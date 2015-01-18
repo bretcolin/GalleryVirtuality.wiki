@@ -1,5 +1,4 @@
 ![](https://code.google.com/p/gallery-virtuality-project/logo?cct=1421477591)
-![](https://code.google.com/p/gallery-virtuality-project/logo?cct=1421477591)
 Welcome to the GalleryVirtuality wiki!
 ![](http://4.bp.blogspot.com/-ieQEFtLTFdg/VLoSHeoiQ5I/AAAAAAAAAaw/33E8ysvMVwc/s1600/shot0008.jpg)
 
