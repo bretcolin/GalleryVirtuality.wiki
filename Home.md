@@ -11,3 +11,5 @@ On the Community side, Karen Christine Patrick the "Cruise Director" has created
 Blog: http://galleryvirtuality.blogspot.com/
 
 G+ Community: http://goo.gl/vJbBYq
+
+Introduction Video: http://youtu.be/o8LOf-aSjx8
