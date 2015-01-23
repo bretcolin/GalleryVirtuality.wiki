@@ -1,7 +1,7 @@
 ![](https://code.google.com/p/gallery-virtuality-project/logo?cct=1421477591)
 **Welcome to the GalleryVirtuality wiki!**
 ![](http://media.moddb.com/cache/images/members/1/237/236301/thumb_620x2000/shot0000.jpg)
-
+Special thank you to Andre Miripolsky for his wonderful artwork, he can be contacted at miripolskystudio@gmail.com for more information on his great works of art.
 PROJECT SUMMARY: The GalleryVirtuality Project is an Open Source creator community of users and developers co-creating GalleryVirtuality, a "Neutral Zone" virtual environment using the Quake III Game Engine that simulates a modern art gallery. The gallery space can be used by artists to show work in a virtual environment familiar to patrons of the arts. The viewer can wander through the rooms, look at the art, get information about the art and artist, with no time limit or distractions. A music track may be added for ambiance. The code is greatly simplified which makes it a useful tool for viewing maps and features in the design phase at one's leisure. The simplified code environment also can help students of gaming design or the visual arts learn basic coding skills and to simulate how art might express in a physical environment.
 
 GVP NEWS: GVP TRENDS TOWARD SUMMER 2015 BETA
