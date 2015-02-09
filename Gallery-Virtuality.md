@@ -19,7 +19,7 @@ Introduction Video: http://youtu.be/o8LOf-aSjx8
 
 <iframe width="560" height="315" src="//www.youtube.com/embed/o8LOf-aSjx8" frameborder="0" allowfullscreen></iframe>
 
-[Download Gallery Virtuality](https://onedrive.live.com/download.aspx?cid=7B0DF2AFA2AA9C29&resid=7B0DF2AFA2AA9C29%21336&authkey=%21APQUW_Vu0bvUE8k&canary=D6ideSCF9lKvGltHn%2B%2B0z5%2F8SZmZ0MOja%2FFxNfGtTE4%3D7)
+[Download Gallery Virtuality](https://onedrive.live.com/download.aspx?cid=7B0DF2AFA2AA9C29&resid=7B0DF2AFA2AA9C29%21337&authkey=%21AAcRkunlJ_Tf28E&canary=lDRe02yUjoXztDuchj1yys0Snc%2FzhWfUCKzdvGEgTIU%3D1)
 
 [Download Gallery Mapper](https://onedrive.live.com/download.aspx?cid=7B0DF2AFA2AA9C29&resid=7B0DF2AFA2AA9C29%21328&authkey=%21AMvFsPDQ0vEHYJQ&canary=D6ideSCF9lKvGltHn%2B%2B0z5%2F8SZmZ0MOja%2FFxNfGtTE4%3D9)
 
